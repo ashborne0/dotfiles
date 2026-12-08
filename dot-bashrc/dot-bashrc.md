@@ -131,25 +131,25 @@ eval "$(pyenv init - bash)"
 # Git 
 git config --global user.name "user"
 git config --global user.email "user@example.com"
-sets main as the default branch name, enables rebase on pull, and caches credentials
+# sets main as the default branch name, enables rebase on pull, and caches credentials
 git config --global init.defaultBranch main
 git config --global pull.rebase true
 git config --global core.editor "vim"
 # SSH Keys (generate and add an SSH key for Git on Ubuntu) (3 / 5 DONE)
 ssh-keygen -t ed25519 -C "user@example.com"
-Press twice for no passphrase.
-Verification: Your terminal displays a randomart image and confirms that your public key was saved to /home/<user>/.ssh/id_ed25519.pub.
-/home/user-muhammad-user/.ssh/id_ed25519.pub
-ssh-ed25519 AAAAC3NzaC1lZDI1NTE5AAAAIISGcA6m/LR8wmZR8fiL5HgJREIgSElNPl8oEf255i39 user@example.com
+# Press twice for no passphrase.
+# Verification: Your terminal displays a randomart image and confirms that your public key was saved to /home/<user>/.ssh/id_ed25519.pub.
+# /home/user-muhammad-user/.ssh/id_ed25519.pub
+# xxx
 
 eval "$(ssh-agent -s)"
 ssh-add ~/.ssh/id_ed25519
-Identity added: /home/user-muhammad-user/.ssh/id_ed25519 (user@example.com)
-Print and copy your public key and add to target Git provider:
-# Bitbucket (BRI)
-Go to Personal Settings > SSH Keys > Add Keys.
-Paste the key and save. 
-Test Connection
+# Identity added: /home/user-muhammad-user/.ssh/id_ed25519 (user@example.com)
+# Print and copy your public key and add to target Git provider:
+# Bitbucket (Comp)
+# Go to Personal Settings > SSH Keys > Add Keys.
+# Paste the key and save. 
+# Test Connection
 ssh -T git@github.com
 ssh -T git@bitbucket.com
 # Terraform
@@ -199,7 +199,7 @@ sudo ln -sf /opt/kubectx/kubectx /usr/local/bin/kubectx
 sudo ln -sf /opt/kubectx/kubens /usr/local/bin/kubens
 curl -sL https://github.com/derailed/k9s/releases/latest/download/k9s_Linux_amd64.tar.gz | sudo tar -xz -C /usr/local/bin k9s
 
-Network tools
+# Network tools
 sudo apt update
 sudo apt install -y dnsutils traceroute iputils-tracepath mtr-tiny netcat-openbsd net-tools whois tcpdump openssl curl whois
 
