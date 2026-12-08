@@ -203,6 +203,61 @@ curl -sL https://github.com/derailed/k9s/releases/latest/download/k9s_Linux_amd6
 sudo apt update
 sudo apt install -y dnsutils traceroute iputils-tracepath mtr-tiny netcat-openbsd net-tools whois tcpdump openssl curl whois
 
+# VIM
+sudo apt install vim
+<!-- " Disable vi compatibility
+set nocompatible
+
+" General usability
+syntax on
+set number
+set showmatch
+set hlsearch
+set incsearch
+set ignorecase
+set smartcase
+set wildmenu
+set wildmode=list:longest
+
+" Indentation (4 spaces)
+set tabstop=4
+set shiftwidth=4
+set softtabstop=4
+set expandtab
+set autoindent
+set smartindent
+
+" Buffer management
+set hidden
+set nobackup
+set nowritebackup
+set noswapfile
+
+" Plugins (optional but recommended)
+" Install vim-sensible for additional sensible defaults
+" Bundle 'tpope/vim-sensible'    -->
+" Smarter language-aware indentation (replaces smartindent)
+filetype plugin indent on
+
+" Visual & UI improvements
+set relativenumber          " Hybrid line numbers for easier vertical jumps
+set cursorline              " Subtle highlight on the current line
+set scrolloff=8             " Keep 8 lines visible above/below cursor when scrolling
+set signcolumn=yes          " Prevent text shifting when signs/errors appear
+set termguicolors           " Enable 24-bit RGB colors in modern terminals
+
+" Better split behavior
+set splitbelow              " Open horizontal splits below current window
+set splitright              " Open vertical splits to the right of current window
+
+" System clipboard & mouse support
+set clipboard=unnamedplus   " Yank/paste directly with system clipboard (+ register)
+set mouse=a                 " Enable mouse scrolling and resizing
+
+" Persistent undo (survives closing Vim)
+set undofile
+set undodir=~/.vim/undodir
+
 # custom alias
 # ALIAS K8s
 alias k=kubectl
